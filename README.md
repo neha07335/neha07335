@@ -30,14 +30,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-![Neha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=neha07335&show_icons=true&theme=default&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=neha07335&layout=compact&theme=default&hide_border=true)
-
----
-
 ## 📬 Reach Me
 
 - 📧 Email: [nehabavaskar2005@gmail.com](mailto:nehabavaskar2005@gmail.com)
